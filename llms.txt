@@ -36,6 +36,8 @@ Merag Nokhiz is a Cloud & On-Prem Systems Architect and Engineer based in German
 
 Technical writing on cloud infrastructure, platform engineering, AI systems, and industry observations.
 
+- [Your Agents Need an Identity, Not an API Key](https://nokhiz.github.io/blog/17_agent_identity)
+- [The AI Act Deadline Moved to 2028. Your Architecture Can't Wait](https://nokhiz.github.io/blog/18_ai_act_medtech)
 - [Why the Coding Language Won't Matter: Specialists Lose, Generalists Win](https://nokhiz.github.io/blog/15_specialists_vs_generalists)
 - [Time & Material Is Dead: Why Only Full-Service Consultants Win Now](https://nokhiz.github.io/blog/16_full_service_consultants)
 - [The Law of the Diligent: How AI Moves Value From Skill to Effort](https://nokhiz.github.io/blog/14_law_of_diligence)
