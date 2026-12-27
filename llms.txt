@@ -68,6 +68,9 @@ Technical writing on cloud infrastructure, platform engineering, AI systems, and
 
 Enterprise infrastructure and platform engineering projects across automotive, medtech, and optics industries.
 
+- [Startup Application on Azure, from MVP to Production](https://nokhiz.github.io/projects/startup_azure_mvp/): Taking an existing startup MVP to production on Azure, with a secure, automated, and monitored cloud environment built from scratch.
+- [Azure Landing Zone Build for a Mid-Sized Company](https://nokhiz.github.io/projects/sme_landingzone_build/): Design and implementation of a new Azure Landing Zone for a mid-sized company, right-sized for a small IT team and delivered fully as code.
+- [Azure Landing Zone Review & Remediation](https://nokhiz.github.io/projects/sme_landingzone_remediation/): Assessment and remediation of an existing Azure Landing Zone for a mid-sized company: structure, access, network, policies, and cost brought back under control.
 - [Enterprise Internal Development Platform (IDP) on Azure](https://nokhiz.github.io/projects/bbraun_idp/): Design and development of an Internal Development Platform (IDP) on Azure to empower teams with standardized, secure, and automated cloud-native application environments.
 - [MedTech IoT Platform on Azure](https://nokhiz.github.io/projects/bbraun_iot_medtech/): Re-architected and migrated B. Braun’s MedTech IoT proof-of-concept into a scalable, secure, and production-grade Azure cloud platform for device data ingestion, analytics, and visualization.
 - [Enterprise Azure Landing Zone Platform on Azure](https://nokhiz.github.io/projects/bbraun_landingzone/): Design, development, and operations of a secure and scalable Azure Landing Zone for enterprise-wide cloud enablement at B. Braun.
