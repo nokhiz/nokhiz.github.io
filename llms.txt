@@ -10,6 +10,7 @@
 - [Services](https://nokhiz.github.io/services/)
 - [Tech Stack](https://nokhiz.github.io/tech/)
 - [Contact](https://nokhiz.github.io/contact/)
+- [Legal Notice (Impressum) & Privacy Policy](https://nokhiz.github.io/impressum/en/)
 
 ## About Merag Nokhiz
 

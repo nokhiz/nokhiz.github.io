@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/mermaid.core.DK-yw189.js","_astro/preload-helper.CVfkMyKi.js"])))=>i.map(i=>d[i]);
+import{_ as r}from"./preload-helper.CVfkMyKi.js";if(document.querySelector(".mermaid")){const{default:e}=await r(async()=>{const{default:a}=await import("./mermaid.core.DK-yw189.js").then(t=>t.bn);return{default:a}},__vite__mapDeps([0,1]));e.initialize({startOnLoad:!1}),await e.run({querySelector:".mermaid"})}
