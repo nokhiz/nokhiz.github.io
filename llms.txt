@@ -46,8 +46,8 @@ Consulting packages. Scope and prices are on each page.
 
 Technical writing on cloud infrastructure, platform engineering, AI systems, and industry observations.
 
-- [Your Agents Need an Identity, Not an API Key](https://nokhiz.github.io/blog/17_agent_identity/): Why AI agents need their own identity instead of a shared API key: delegation, short-lived tokens, MCP authorization, ownership and a clean off switch.
-- [The AI Act Deadline Moved to 2028. Your Architecture Can't Wait](https://nokhiz.github.io/blog/18_ai_act_medtech/): High-risk rules for AI in medical devices now apply from August 2028. What MedTech teams should build today: logs, lineage, oversight, change control.
+- [Your Agents Need an Identity, Not an API Key](https://nokhiz.github.io/blog/18_agent_identity/): Why AI agents need their own identity instead of a shared API key: delegation, short-lived tokens, MCP authorization, ownership and a clean off switch.
+- [The AI Act Deadline Moved to 2028. Your Architecture Can't Wait](https://nokhiz.github.io/blog/17_ai_act_medtech/): High-risk rules for AI in medical devices now apply from August 2028. What MedTech teams should build today: logs, lineage, oversight, change control.
 - [Why the Coding Language Won't Matter: Specialists Lose, Generalists Win](https://nokhiz.github.io/blog/15_specialists_vs_generalists/): AI coding agents are collapsing the cost of switching languages. What used to take a career to master now takes a prompt — and that changes who wins.
 - [Time & Material Is Dead: Why Only Full-Service Consultants Win Now](https://nokhiz.github.io/blog/16_full_service_consultants/): AI turns billable hours into skills and inference cost. Partial expertise no longer survives a client comparison — only full-stack consultants win.
 - [The Law of the Diligent: How AI Moves Value From Skill to Effort](https://nokhiz.github.io/blog/14_law_of_diligence/): AI is turning domain skill — tech, sales, ops, management — into a commodity. What's left to differentiate people is no longer expertise, but diligence.
